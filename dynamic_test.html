@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dynamic Properties Lab Test</title>
+</head>
+<body>
+  <h3>Dynamic Elements Test Page</h3>
+  <button id="enableAfter" disabled>Will enable after 5 seconds</button>
+  <div id="delayedBox" style="display: none; margin-top: 12px;">
+    Delayed element is now visible!
+  </div>
+
+  <script>
+    setTimeout(() => {
+      const btn = document.getElementById("enableAfter");
+      btn.disabled = false;
+      btn.textContent = "Enabled now!";
+    }, 5000);
+
+    setTimeout(() => {
+      document.getElementById("delayedBox").style.display = "block";
+    }, 3000);
+  </script>
+</body>
+</html>
