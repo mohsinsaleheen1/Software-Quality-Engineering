@@ -105,64 +105,6 @@ SQE-Labs/
 *Note: Folder and file names in this example are illustrative. Adjust
 them to match the actual names used in your repository.*
 
-## Installation & Setup
-
-### 1. Install Python
-
-Download and install Python 3 from
-[python.org](https://www.python.org/downloads/).
-
-### 2. Clone the repository
-
-``` bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-```
-
-Move into the project directory:
-
-``` bash
-cd YOUR_REPOSITORY_NAME
-```
-
-### 3. Install Selenium
-
-``` bash
-python -m pip install -U selenium
-```
-
-### 4. Verify Selenium installation
-
-``` bash
-python -c "import selenium; print(selenium.__version__)"
-```
-
-### 5. Run a Python script
-
-Navigate to the relevant lab folder and run a script:
-
-``` bash
-python filename.py
-```
-
-Make sure Google Chrome is installed. In a standard Selenium setup,
-Selenium Manager normally handles the required browser driver
-automatically.
-
-## Practice Websites
-
-The labs use practice websites and pages, including:
-
--   [Google](https://www.google.com/)
--   [Wikipedia](https://www.wikipedia.org/)
--   [W3Schools HTML
-    Forms](https://www.w3schools.com/html/html_forms.asp)
--   [DemoQA Practice Form](https://demoqa.com/automation-practice-form)
--   [DemoQA Alerts](https://demoqa.com/alerts)
--   [DemoQA Dynamic Properties](https://demoqa.com/dynamic-properties)
-
-*Note: Website layouts, element attributes, and expected outputs may
-change over time.*
-
 ## Conclusion
 
 These labs provided practical experience with the fundamentals of web
