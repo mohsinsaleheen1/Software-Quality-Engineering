@@ -1,16 +1,13 @@
 # Software Quality Engineering (SQE) -- Selenium Automation Labs
 
 ## Course Information
-
-  Detail               Information
-  -------------------- ------------------------------
-  **Course Name**      Software Quality Engineering
-  **Course Code**      SEN-317
-  **Student Name**     Mohsin Saleheen
-  **Student ID**       BSE-24F-631
-  **Semester**         5th Semester
-  **Section**          SE-5B
-  **Lab Instructor**   Hassan Raza
+  * Course Name  :   Software Quality Engineering 
+  * Course Code  :     SEN-317
+  * Student Name :     Mohsin Saleheen
+  * Student ID   :    BSE-24F-631
+  * Semester     :         5th Semester
+  * Section      :    SE-5B
+  * Lab Instructor :   Hassan Raza
 
 ## About This Repository
 
@@ -25,85 +22,13 @@ JavaScript alerts and pop-ups, and using waits for dynamic web elements.
 Each lab provides hands-on practice with Selenium commands and
 automation workflows.
 
-## Tools & Technologies
+## Tools & Technologies:
 
--   **Python 3** -- Programming language used to write automation
-    scripts.
--   **Selenium WebDriver** -- Tool used to automate browser actions and
-    test web pages.
--   **Google Chrome** -- Web browser controlled through Selenium.
--   **VS Code / PyCharm** -- Code editors used to write and run Python
-    scripts.
--   **Chrome Developer Tools** -- Used to inspect HTML elements and
-    their attributes.
-
-## Labs Overview
-
-  -----------------------------------------------------------------------
-  Lab                     Topic                   Description
-  ----------------------- ----------------------- -----------------------
-  **Lab 01**              Launch Browser &        Launch Chrome, open
-                          Navigate URLs           websites, read page
-                                                  titles and URLs,
-                                                  navigate backward and
-                                                  forward, refresh pages,
-                                                  and close browser
-                                                  sessions.
-
-  **Lab 02**              Locating Web Elements   Find web elements using
-                                                  ID, Name, Class Name,
-                                                  Tag Name, Link Text,
-                                                  Partial Link Text, CSS
-                                                  Selectors, and XPath.
-
-  **Lab 03**              Interacting with Form   Automate text fields,
-                          Elements                type and clear input,
-                                                  click checkboxes and
-                                                  radio buttons, and
-                                                  select dropdown
-                                                  options.
-
-  **Lab 04**              Handling Alerts &       Handle JavaScript
-                          Pop-ups                 alert, confirmation,
-                                                  and prompt dialogs
-                                                  using Selenium's Alert
-                                                  interface.
-
-  **Lab 05**              Waiting Mechanisms      Use implicit and
-                                                  explicit waits to
-                                                  handle dynamically
-                                                  loaded elements and
-                                                  compare their behavior.
-  -----------------------------------------------------------------------
-
-## Repository Structure
-
-The repository is organized by lab so that each practical task can be
-found easily.
-
-``` text
-SQE-Labs/
-│
-├── Lab-01/
-│   └── Python scripts and lab work
-│
-├── Lab-02/
-│   └── Python scripts and lab work
-│
-├── Lab-03/
-│   └── Python scripts and lab work
-│
-├── Lab-04/
-│   └── Python scripts and lab work
-│
-├── Lab-05/
-│   └── Python scripts and lab work
-│
-└── README.md
-```
-
-*Note: Folder and file names in this example are illustrative. Adjust
-them to match the actual names used in your repository.*
+- Python
+- Selenium WebDriver
+- Visual Studio Code
+- Google Chrome
+- GitHub
 
 ## Conclusion
 
